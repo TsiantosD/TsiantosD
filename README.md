@@ -27,9 +27,9 @@
 ## Table of Contents
 
 - [About Me](#about-me)
+- [Technologies & Tools](#technologies--tools) <!-- - [Current Focus & Interests](#current-focus--interests) -->
 - [Featured Projects](#featured-projects)
 - [Project Index](#project-index)
-- [Technologies & Tools](#technologies--tools) <!-- - [Current Focus & Interests](#current-focus--interests) -->
 - [GitHub Activity](#github-activity)
 - [Contact](#contact)
 
@@ -38,6 +38,45 @@
 I am interested in the intersection of **computer architecture, digital hardware, hardware security, and high-performance computing**. My projects range from RISC-V processor experimentation and FPGA evaluation to fault simulation for VLSI circuits, electromagnetic side-channel research, CUDA optimization, embedded systems, and network protocols.
 
 I enjoy building complete and reproducible engineering workflows that combine low-level implementations with correctness testing, automation, measurements, and clear technical documentation.
+
+## Technologies & Tools
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php,bash&perline=10" alt="C, C++, Python, Java, JavaScript, TypeScript, PHP, HTML, CSS, and Bash" />
+</p>
+
+<p>
+  <!-- <img src="https://img.shields.io/badge/Ada-025E8C?style=for-the-badge&logo=ada&logoColor=white" alt="Ada" /> -->
+  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
+  <img src="https://img.shields.io/badge/Tcl-1E5A96?style=for-the-badge&logo=tcl&logoColor=white" alt="Tcl" />
+</p>
+
+### Hardware, Architecture & Parallel Computing
+
+<p>
+  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" />
+  <img src="https://img.shields.io/badge/SystemVerilog-7E4A8C?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
+  <img src="https://img.shields.io/badge/Verilog-5C2D91?style=for-the-badge&logoColor=white" alt="Verilog" />
+  <img src="https://img.shields.io/badge/VHDL-1565C0?style=for-the-badge&logoColor=white" alt="VHDL" />
+  <img src="https://img.shields.io/badge/FPGA-00979D?style=for-the-badge&logoColor=white" alt="FPGA" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+  <img src="https://img.shields.io/badge/OpenMP-000000?style=for-the-badge&logo=openmp&logoColor=white" alt="OpenMP" />
+</p>
+
+### Engineering & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,cmake,vscode&perline=6" alt="Git, GitHub, Linux, Docker, CMake, and Visual Studio Code" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AMD%20Vivado-F15B2A?style=for-the-badge&logo=amd&logoColor=white" alt="AMD Vivado" />
+  <img src="https://img.shields.io/badge/GNU%20Radio-2A2B2E?style=for-the-badge&logo=gnu&logoColor=white" alt="GNU Radio" />
+  <img src="https://img.shields.io/badge/Icarus%20Verilog-4B0082?style=for-the-badge&logoColor=white" alt="Icarus Verilog" />
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=gnu&logoColor=white" alt="GNU Make" />
+</p>
 
 ## Featured Projects
 
@@ -160,45 +199,6 @@ My personal website for presenting engineering projects, coursework, technical r
 | [Shopranos Theme](https://github.com/TsiantosD/shopranos-theme) | Front-end theme developed for a Shopranos hackathon. | JavaScript, HTML, CSS, SCSS |
 | [Blog App](https://github.com/TsiantosD/blog-app) | Demo blog application developed for interviewing purposes. | PHP, Blade, JavaScript, Docker |
 | [CodeWeek GitHub Course](https://github.com/TsiantosD/CodeWeekGithubCourse) | Introductory web and GitHub course material. | HTML, CSS |
-
-## Technologies & Tools
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,php,bash&perline=10" alt="C, C++, Python, Java, JavaScript, TypeScript, PHP, HTML, CSS, and Bash" />
-</p>
-
-<p>
-  <!-- <img src="https://img.shields.io/badge/Ada-025E8C?style=for-the-badge&logo=ada&logoColor=white" alt="Ada" /> -->
-  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
-  <img src="https://img.shields.io/badge/Tcl-1E5A96?style=for-the-badge&logo=tcl&logoColor=white" alt="Tcl" />
-</p>
-
-### Hardware, Architecture & Parallel Computing
-
-<p>
-  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" />
-  <img src="https://img.shields.io/badge/SystemVerilog-7E4A8C?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
-  <img src="https://img.shields.io/badge/Verilog-5C2D91?style=for-the-badge&logoColor=white" alt="Verilog" />
-  <img src="https://img.shields.io/badge/VHDL-1565C0?style=for-the-badge&logoColor=white" alt="VHDL" />
-  <img src="https://img.shields.io/badge/FPGA-00979D?style=for-the-badge&logoColor=white" alt="FPGA" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
-  <img src="https://img.shields.io/badge/OpenMP-000000?style=for-the-badge&logo=openmp&logoColor=white" alt="OpenMP" />
-</p>
-
-### Engineering & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,cmake,vscode&perline=6" alt="Git, GitHub, Linux, Docker, CMake, and Visual Studio Code" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/AMD%20Vivado-F15B2A?style=for-the-badge&logo=amd&logoColor=white" alt="AMD Vivado" />
-  <img src="https://img.shields.io/badge/GNU%20Radio-2A2B2E?style=for-the-badge&logo=gnu&logoColor=white" alt="GNU Radio" />
-  <img src="https://img.shields.io/badge/Icarus%20Verilog-4B0082?style=for-the-badge&logoColor=white" alt="Icarus Verilog" />
-  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=gnu&logoColor=white" alt="GNU Make" />
-</p>
 
 <!-- ## Current Focus & Interests
 
