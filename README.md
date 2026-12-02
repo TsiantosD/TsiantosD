@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tsiantosd.tech"><strong>Portfolio</strong></a>
+  <a href="https://tsiantosd.dev"><strong>Portfolio</strong></a>
   ·
   <a href="https://github.com/TsiantosD"><strong>GitHub</strong></a>
 </p>
